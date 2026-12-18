@@ -22,7 +22,7 @@ data = {
     ],
     "Chuyen_can": [8, 9, 7, 10, 8, 10, 6, 7, 9, 8],
     "Giua_ky": [7, 8, 6, 7, 9, 9, 7, 8, 7, 9],
-    "Cuoi_ky": [8, 9, 8, 9, 7, 9, 9, 6, 7, 8, 10]
+    "Cuoi_ky": [8, 9, 8, 7, 9, 9, 6, 7, 8, 10]
 }
 # 5. Tao DataFrame
 df = pd.DataFrame(data)
