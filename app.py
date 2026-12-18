@@ -14,21 +14,21 @@ data = {
     "Ho_ten": [
         "Nguyen Van An",
         "Tran Thi Binh",
-        "Le Minh Chi",
+        "Le Thuy Chi",
         "Pham Quoc Dung",
-        "Hoang Thu Ha",
-        "Nguyen Van Lan",
+        "Pham Thi Ha",
+        "Nguyen Ngoc Lan",
         "Tran Quang Minh",
-        "Le Hoang Nam",
-        "Pham Minh Phuc",
-        "Nguyen Thu Trang"
+        "Nguyen Hoai Nam",
+        "Mai Hoang Phuc",
+        "Cao Thuy Trang"
     ],
 
-    "Chuyen_can": [8, 9, 7, 10, 8, 6, 9, 7, 8, 9],
+    "Chuyen_can": [8, 9, 7, 10, 8, 10, 6, 7, 9, 8],
 
-    "Giua_ky": [7, 8, 8, 9, 7, 6, 8, 7, 8, 9],
+    "Giua_ky": [7, 8, 6, 7, 9, 9, 7, 8, 7, 9],
 
-    "Cuoi_ky": [8, 9, 7, 9, 8, 5, 9, 8, 7, 10]
+    "Cuoi_ky": [8, 9, 8, 9, 7, 9, 9, 6, 7, 8, 10]
 }
 
 # 5. Tao DataFrame
